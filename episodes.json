@@ -84,5 +84,20 @@
     "transcript": "audio/ep006.transcript.html",
     "vtt": "audio/ep006.vtt",
     "cover": "covers/ep006.jpg"
+  },
+  {
+    "no": 7,
+    "date": "2026-11-30",
+    "title": "Loxwood tickets and Riot Christmas Social",
+    "summary": "Loxwood Joust twenty twenty-seven tickets are on sale, Riot's queer Christmas rave in Brixton on the tenth of December, and a Lewisham fundraiser night, plus the week's theatre, films, food and comedy.",
+    "file": "audio/ep007.mp3",
+    "bytes": 3169527,
+    "duration": "00:08:14",
+    "music": true,
+    "music_credit": "Music: \u201cShowtime - Cabaret - Revue\u201d by JuliusH (Pixabay).",
+    "chapters": "audio/ep007.chapters.json",
+    "transcript": "audio/ep007.transcript.html",
+    "vtt": "audio/ep007.vtt",
+    "cover": "covers/ep007.jpg"
   }
 ]
