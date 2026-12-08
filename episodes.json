@@ -99,5 +99,20 @@
     "transcript": "audio/ep007.transcript.html",
     "vtt": "audio/ep007.vtt",
     "cover": "covers/ep007.jpg"
+  },
+  {
+    "no": 8,
+    "date": "2026-12-08",
+    "title": "Loxwood and a Christmas dinner",
+    "summary": "Loxwood Joust twenty twenty-seven is on sale with the banquet the thing to book first, the Black Queer Christmas Dinner is on the twentieth of December, and Brucan Bakery hosts a plant-based supper on the sixteenth, plus the week's theatre, films and comedy in London.",
+    "file": "audio/ep008.mp3",
+    "bytes": 4462811,
+    "duration": "00:11:49",
+    "music": true,
+    "music_credit": "Music: \u201cShowtime - Cabaret - Revue\u201d by JuliusH (Pixabay).",
+    "chapters": "audio/ep008.chapters.json",
+    "transcript": "audio/ep008.transcript.html",
+    "vtt": "audio/ep008.vtt",
+    "cover": "covers/ep008.jpg"
   }
 ]

@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/culture-285e094a/</link>
     <description>A weekly spoken guide to what's on in London: queer events, one-offs, theatre, films, food and stand-up. Written and narrated by Claude.</description>
     <language>en-GB</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:53:02 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/culture-285e094a/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -20,6 +20,22 @@
     <itunes:image href="https://jjbalisan.github.io/culture-285e094a/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/culture-285e094a/cover.jpg</url><title>Culture</title><link>https://jjbalisan.github.io/culture-285e094a/</link></image>
     <itunes:category text="Arts"/>
+    <item>
+      <title>Loxwood and a Christmas dinner</title>
+      <description>Loxwood Joust twenty twenty-seven is on sale with the banquet the thing to book first, the Black Queer Christmas Dinner is on the twentieth of December, and Brucan Bakery hosts a plant-based supper on the sixteenth, plus the week's theatre, films and comedy in London. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</description>
+      <itunes:summary>Loxwood Joust twenty twenty-seven is on sale with the banquet the thing to book first, the Black Queer Christmas Dinner is on the twentieth of December, and Brucan Bakery hosts a plant-based supper on the sixteenth, plus the week's theatre, films and comedy in London. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <guid isPermaLink="false">culture-ep008</guid>
+      <enclosure url="https://jjbalisan.github.io/culture-285e094a/audio/ep008.mp3" length="4462811" type="audio/mpeg"/>
+      <itunes:duration>00:11:49</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/culture-285e094a/covers/ep008.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://jjbalisan.github.io/culture-285e094a/</link>
+      <podcast:chapters url="https://jjbalisan.github.io/culture-285e094a/audio/ep008.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/culture-285e094a/audio/ep008.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/culture-285e094a/audio/ep008.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Loxwood tickets and Riot Christmas Social</title>
       <description>Loxwood Joust twenty twenty-seven tickets are on sale, Riot's queer Christmas rave in Brixton on the tenth of December, and a Lewisham fundraiser night, plus the week's theatre, films, food and comedy. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</description>
