@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Introduction"
+    },
+    {
+      "startTime": 48,
+      "title": "Queer events"
+    },
+    {
+      "startTime": 166,
+      "title": "One-offs"
+    },
+    {
+      "startTime": 231,
+      "title": "Date ideas"
+    },
+    {
+      "startTime": 258,
+      "title": "On sale soon"
+    },
+    {
+      "startTime": 313,
+      "title": "Smaller theatres"
+    },
+    {
+      "startTime": 327,
+      "title": "Films"
+    },
+    {
+      "startTime": 365,
+      "title": "Food"
+    },
+    {
+      "startTime": 396,
+      "title": "Comedy"
+    }
+  ]
+}

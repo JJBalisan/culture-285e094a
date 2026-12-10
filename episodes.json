@@ -114,5 +114,20 @@
     "transcript": "audio/ep008.transcript.html",
     "vtt": "audio/ep008.vtt",
     "cover": "covers/ep008.jpg"
+  },
+  {
+    "no": 9,
+    "date": "2026-12-10",
+    "title": "Bar Wotever and Pxssy Palace",
+    "summary": "Bar Wotever's Survival Party in Deptford on the eleventh of December and Pxssy Palace on the nineteenth, plus Once Upon a Time in Harlem at the B F I, festive shows at the Southbank Centre and the week's ticket news.",
+    "file": "audio/ep009.mp3",
+    "bytes": 2866606,
+    "duration": "00:07:23",
+    "music": true,
+    "music_credit": "Music: \u201cShowtime - Cabaret - Revue\u201d by JuliusH (Pixabay).",
+    "chapters": "audio/ep009.chapters.json",
+    "transcript": "audio/ep009.transcript.html",
+    "vtt": "audio/ep009.vtt",
+    "cover": "covers/ep009.jpg"
   }
 ]
