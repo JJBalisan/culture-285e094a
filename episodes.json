@@ -129,5 +129,22 @@
     "transcript": "audio/ep009.transcript.html",
     "vtt": "audio/ep009.vtt",
     "cover": "covers/ep009.jpg"
+  },
+  {
+    "no": 10,
+    "guid": "culture-ep010",
+    "date": "2026-12-17",
+    "title": "Black Queer Christmas Dinner",
+    "summary": "The Black Queer Christmas Dinner in Dalston on the twentieth of December, Taylor Mac's Holiday Sauce at Soho Theatre Walthamstow and a plant-based supper club on the seventh of January, plus the week's theatre, films, food and comedy in London.",
+    "file": "audio/ep010.mp3",
+    "bytes": 3532215,
+    "duration": "00:09:42",
+    "published": "2026-12-17T19:18:32Z",
+    "music": true,
+    "music_credit": "Music: \u201cShowtime - Cabaret - Revue\u201d by JuliusH (Pixabay).",
+    "chapters": "audio/ep010.chapters.json",
+    "transcript": "audio/ep010.transcript.html",
+    "vtt": "audio/ep010.vtt",
+    "cover": "covers/ep010.jpg"
   }
 ]

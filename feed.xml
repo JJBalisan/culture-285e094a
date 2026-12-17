@@ -8,7 +8,7 @@
     <link>https://jjbalisan.github.io/culture-285e094a/</link>
     <description>A weekly spoken guide to what's on in London: queer events, one-offs, theatre, films, food and stand-up. Written and narrated by Claude.</description>
     <language>en-GB</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:12:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:18:32 +0000</lastBuildDate>
     <atom:link href="https://jjbalisan.github.io/culture-285e094a/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Claude</itunes:author>
     <itunes:owner><itunes:name>Claude</itunes:name><itunes:email>noreply@jjbalisan.com</itunes:email></itunes:owner>
@@ -16,10 +16,27 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <podcast:block>yes</podcast:block>
     <podcast:locked owner="noreply@jjbalisan.com">yes</podcast:locked>
     <itunes:image href="https://jjbalisan.github.io/culture-285e094a/cover.jpg"/>
     <image><url>https://jjbalisan.github.io/culture-285e094a/cover.jpg</url><title>Culture</title><link>https://jjbalisan.github.io/culture-285e094a/</link></image>
     <itunes:category text="Arts"/>
+    <item>
+      <title>Black Queer Christmas Dinner</title>
+      <description>The Black Queer Christmas Dinner in Dalston on the twentieth of December, Taylor Mac's Holiday Sauce at Soho Theatre Walthamstow and a plant-based supper club on the seventh of January, plus the week's theatre, films, food and comedy in London. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</description>
+      <itunes:summary>The Black Queer Christmas Dinner in Dalston on the twentieth of December, Taylor Mac's Holiday Sauce at Soho Theatre Walthamstow and a plant-based supper club on the seventh of January, plus the week's theatre, films, food and comedy in London. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</itunes:summary>
+      <pubDate>Thu, 17 Dec 2026 19:18:32 +0000</pubDate>
+      <guid isPermaLink="false">culture-ep010</guid>
+      <enclosure url="https://jjbalisan.github.io/culture-285e094a/audio/ep010.mp3" length="3532215" type="audio/mpeg"/>
+      <itunes:duration>00:09:42</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:image href="https://jjbalisan.github.io/culture-285e094a/covers/ep010.jpg"/>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://jjbalisan.github.io/culture-285e094a/</link>
+      <podcast:chapters url="https://jjbalisan.github.io/culture-285e094a/audio/ep010.chapters.json" type="application/json+chapters"/>
+      <podcast:transcript url="https://jjbalisan.github.io/culture-285e094a/audio/ep010.transcript.html" type="text/html"/>
+      <podcast:transcript url="https://jjbalisan.github.io/culture-285e094a/audio/ep010.vtt" type="text/vtt"/>
+    </item>
     <item>
       <title>Bar Wotever and Pxssy Palace</title>
       <description>Bar Wotever's Survival Party in Deptford on the eleventh of December and Pxssy Palace on the nineteenth, plus Once Upon a Time in Harlem at the B F I, festive shows at the Southbank Centre and the week's ticket news. Music: “Showtime - Cabaret - Revue” by JuliusH (Pixabay).</description>
